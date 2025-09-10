@@ -24,7 +24,7 @@ interface NavItem {
 
 const navItems: NavItem[] = [
   { title: 'Dashboard', href: '/dashboard', icon: Home },
-  { title: 'Appointments', href: '/appointments', icon: Calendar },
+  { title: 'Calls', href: '/appointments', icon: Calendar },
   { title: 'Patients', href: '/patients', icon: Users },
   { title: 'Prescriptions', href: '/prescriptions', icon: FileText },
   { title: 'Billing', href: '/billing', icon: CreditCard },
